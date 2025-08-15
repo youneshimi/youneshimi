@@ -6,9 +6,7 @@
 
 <img src="https://github.com/youneshimi/youneshimi/blob/main/profile-img.png" align="right" width="25%" alt="Profile image"/>
 
-### About Me
-
-I am **Younes Shimi**, a Web & Mobile Technology Engineer graduated from the Euro-Mediterranean University of Fez. Passionate about creating innovative solutions, I specialize in developing scalable and efficient web and mobile applications. My commitment to excellence drives me to explore and master the latest technologies, ensuring meaningful contributions to every project I undertake.
+A **Web & Mobile Technology Engineer**. Passionate about creating innovative solutions, I specialize in developing scalable and efficient web and mobile applications. My commitment to excellence drives me to explore and master the latest technologies, ensuring meaningful contributions to every project I undertake.
 
 ---
 
