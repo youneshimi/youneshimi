@@ -128,12 +128,12 @@ const younes: Engineer = {
 <!-- ═══════════════════════════  VALUES  ═══════════════════════════ -->
 ## 🌟 What drives me
 
-| | |
-|:--:|:--|
-| 🚀 **Innovation** | Constantly exploring emerging trends in web, mobile and generative AI. |
-| 🔓 **Open Source** | Contributing to projects that promote collaboration and accessibility. |
-| 📸 **Photography** | Capturing moments through digital lenses. |
-| 🌍 **Community** | Supporting rural development through the AJDRE association. |
+<table align="center">
+  <tr><td align="center">🚀 <b>Innovation</b></td><td>Constantly exploring emerging trends in web, mobile and generative AI.</td></tr>
+  <tr><td align="center">🔓 <b>Open Source</b></td><td>Contributing to projects that promote collaboration and accessibility.</td></tr>
+  <tr><td align="center">📸 <b>Photography</b></td><td>Capturing moments through digital lenses.</td></tr>
+  <tr><td align="center">🌍 <b>Community</b></td><td>Supporting rural development through the AJDRE association.</td></tr>
+</table>
 
 <p align="center">
   <b>Always open to talk about tech, AI and collaboration — let's build something impactful together.</b><br/><br/>
