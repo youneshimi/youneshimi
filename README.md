@@ -18,7 +18,7 @@
 </p>
 
 <!-- ═══════════════════════════  WHOAMI  ═══════════════════════════ -->
-## `$ whoami`
+## 💻 whoami
 
 <img src="./profile-img.png" align="right" width="230" alt="Younes Shimi"/>
 
