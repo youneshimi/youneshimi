@@ -34,7 +34,7 @@
       <text x="236" y="124" class="lbl">Public repos</text>
     </g><g class="in" style="animation-delay:0.3s">
       <rect x="30" y="148" width="176" height="70" rx="12" fill="#ffffff" fill-opacity=".035" stroke="#ff4ecd" stroke-opacity=".35"/>
-      <text x="46" y="188" class="kpi" fill="#ff4ecd">10</text>
+      <text x="46" y="188" class="kpi" fill="#ff4ecd">11</text>
       <text x="46" y="206" class="lbl">Stars earned</text>
     </g><g class="in" style="animation-delay:0.44999999999999996s">
       <rect x="220" y="148" width="176" height="70" rx="12" fill="#ffffff" fill-opacity=".035" stroke="#ffd166" stroke-opacity=".35"/>
